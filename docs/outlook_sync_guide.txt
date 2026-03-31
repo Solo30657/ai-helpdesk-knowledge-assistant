@@ -1,0 +1,14 @@
+Outlook Sync Guide
+
+Use this guide when Outlook is not sending, receiving, or syncing mail correctly.
+
+1. Confirm the device is connected to the internet.
+2. Restart Outlook and reopen the application.
+3. Check whether Outlook is prompting repeatedly for a password and re-enter credentials if needed.
+4. If email still does not sync, remove and re-add the mail profile or account.
+5. Restart the computer and test mail flow again.
+
+Common issue:
+Outlook may stop syncing after a password change until the new password is re-entered.
+
+Escalation: Contact the email support team if Outlook still does not sync after restarting and re-adding the account.

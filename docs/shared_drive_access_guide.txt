@@ -1,0 +1,14 @@
+Shared Drive Access Guide
+
+Use this guide when users cannot see or connect to internal shared drives.
+
+1. Confirm the user is connected to the company VPN when working remotely.
+2. Open File Explorer and verify whether the mapped drive is still listed.
+3. If the drive is missing, reconnect the mapped drive using the approved network path.
+4. Confirm the user still has permission to access the folder.
+5. Restart File Explorer or reboot the computer if the drive does not reconnect correctly.
+
+Common issue:
+Shared drive access may fail when the VPN is disconnected or the stored network path is outdated.
+
+Escalation: Contact the infrastructure team if permissions look correct but the shared drive still cannot be accessed.

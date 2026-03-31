@@ -1,0 +1,14 @@
+VPN Access Guide
+
+Use this guide when employees need remote access to internal systems.
+
+1. Open the company VPN portal or launch the approved VPN client.
+2. Sign in with your company username and current password.
+3. If you forgot your VPN password, select Forgot Password in the portal and follow the reset instructions sent to your email.
+4. After resetting your password, sign in again and reconnect the VPN session.
+5. Confirm your internet connection is stable before retrying.
+
+Common issue:
+If the VPN connects but internal resources still do not load, disconnect and reconnect the VPN session.
+
+Escalation: Contact the network team if the reset email does not arrive within 10 minutes or the VPN client still fails after reconnecting.
